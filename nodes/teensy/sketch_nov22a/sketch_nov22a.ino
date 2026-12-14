@@ -31,8 +31,8 @@
 enum WaitResult { W_OK, W_FAIL, W_TIMEOUT };
 
 // ============================ USER CONFIG ==================================
-const char*    WIFI_SSID  = "Pike Alum (#NeverStopPiking)";
-const char*    WIFI_PASS  = "FullSend123";
+const char*    WIFI_SSID  = "YOUR_WIFI_NAME";
+const char*    WIFI_PASS  = "YOUR_WIFI_PASS";
 const char*    PI_HOST    = "10.0.0.52";   // Pi's reserved (DHCP) LAN address
 const uint16_t PI_PORT    = 5005;             // must match pi_teensy_receiver.py
 const char*    NODE_ID    = "teensy41";

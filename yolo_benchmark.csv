@@ -1,0 +1,96 @@
+camera,clip,analyzed_frames,seconds,ms_per_frame,infer_ms,person_frames,person_detected,objects
+camera1,/home/camera1/2026/12/12/Front Door_00_20261212182200.mp4,36,5.8,161,73,0,no,car:76
+camera1,/home/camera1/2026/12/12/Front Door_00_20261212175515.mp4,120,14.2,118,77,0,no,car:252
+camera1,/home/camera1/2026/12/12/Front Door_00_20261212175507.mp4,24,2.9,120,75,0,no,
+camera1,/home/camera1/2026/11/08/Front Door_00_20261108143919.mp4,24,2.7,114,73,0,no,
+camera1,/home/camera1/2026/10/19/Front Door_00_20261019214655.mp4,72,8.5,118,76,16,YES,car:28 person:16 cat:1
+camera1,/home/camera1/2026/10/19/Front Door_00_20261019212354.mp4,36,4.2,116,74,36,YES,person:36
+camera1,/home/camera1/2026/10/19/Front Door_00_20261019195704.mp4,48,5.5,115,74,21,YES,person:21
+camera1,/home/camera1/2026/10/19/Front Door_00_20261019195607.mp4,36,4.4,122,79,35,YES,person:35
+camera1,/home/camera1/2026/10/19/Front Door_00_20261019194839.mp4,48,6.4,133,90,10,YES,person:10
+camera1,/home/camera1/2026/10/19/Front Door_00_20261019190234.mp4,48,5.6,116,74,19,YES,person:19
+camera1,/home/camera1/2026/10/19/Front Door_00_20261019190208.mp4,36,4.2,118,75,28,YES,person:28
+camera1,/home/camera1/2026/10/19/Front Door_00_20261019190050.mp4,48,5.5,114,74,33,YES,person:33
+camera1,/home/camera1/2026/10/19/Front Door_00_20261019190038.mp4,48,6.9,143,100,24,YES,car:35 person:24 truck:18
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094709.mp4,24,3.0,126,85,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094624.mp4,96,13.6,141,103,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094554.mp4,24,2.8,116,75,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094539.mp4,24,3.4,143,102,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094445.mp4,120,19.9,166,126,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094429.mp4,60,11.1,185,145,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094349.mp4,144,20.6,143,105,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094129.mp4,432,50.0,116,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094117.mp4,48,6.2,129,90,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094050.mp4,60,7.0,117,78,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213094011.mp4,24,2.9,120,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093904.mp4,168,19.4,115,78,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093815.mp4,84,9.7,116,78,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093713.mp4,144,16.8,116,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093642.mp4,48,10.2,213,170,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093621.mp4,36,4.4,124,84,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093536.mp4,108,12.5,116,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093448.mp4,168,19.5,116,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093432.mp4,72,8.4,117,80,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093428.mp4,24,2.8,117,76,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093336.mp4,72,8.3,116,77,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093332.mp4,24,2.8,118,77,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093307.mp4,48,5.7,118,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093239.mp4,60,6.9,115,77,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093209.mp4,48,5.7,118,78,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093108.mp4,156,18.0,115,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093044.mp4,84,9.7,116,76,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093015.mp4,60,7.0,116,78,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213093011.mp4,24,2.8,118,78,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213092148.mp4,24,2.8,117,75,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213092000.mp4,24,2.8,118,77,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091927.mp4,24,2.8,119,78,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091822.mp4,24,2.8,117,77,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091746.mp4,24,2.8,117,76,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091642.mp4,24,2.8,119,76,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091530.mp4,48,5.5,114,75,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091526.mp4,24,2.9,119,76,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091452.mp4,24,2.8,118,77,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091332.mp4,24,2.8,117,74,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091252.mp4,24,2.8,119,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091237.mp4,24,2.9,119,80,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091131.mp4,24,2.8,117,76,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091110.mp4,24,2.9,123,81,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213091004.mp4,24,2.9,120,80,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213090048.mp4,24,2.9,122,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213085958.mp4,24,2.8,118,78,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213085838.mp4,24,2.9,120,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213085714.mp4,24,2.9,121,79,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213085322.mp4,24,2.8,118,74,0,no,
+camera2,/home/camera2/2026/12/13/Back Door_00_20261213084715.mp4,24,2.9,119,75,0,no,
+camera2,/home/camera2/2026/12/12/Back Door_00_20261212182307.mp4,24,2.9,120,77,0,no,
+camera2,/home/camera2/2026/12/12/Back Door_00_20261212182248.mp4,36,4.4,122,77,14,YES,person:14 car:7
+camera2,/home/camera2/2026/12/12/Back Door_00_20261212181716.mp4,24,2.9,120,76,5,YES,car:21 person:5
+camera2,/home/camera2/2026/12/12/Back Door_00_20261212175406.mp4,48,5.6,116,77,17,YES,car:41 person:17
+camera2,/home/camera2/2026/12/12/Back Door_00_20261212175354.mp4,48,5.6,118,77,47,YES,person:48 car:30
+camera2,/home/camera2/2026/11/08/Back Door_00_20261108120902.mp4,24,2.9,121,77,0,no,car:24
+camera2,/home/camera2/2026/10/27/Back Door_00_20261027230804.mp4,24,2.9,122,78,0,no,car:24
+camera2,/home/camera2/2026/10/25/Back Door_00_20261025191247.mp4,24,2.9,120,76,0,no,car:24
+camera2,/home/camera2/2026/10/25/Back Door_00_20261025110404.mp4,24,2.9,121,78,0,no,
+camera2,/home/camera2/2026/10/25/Back Door_00_20261025110145.mp4,24,2.9,119,77,0,no,
+camera2,/home/camera2/2026/10/25/Back Door_00_20261025104440.mp4,24,2.9,123,78,0,no,car:22
+camera2,/home/camera2/2026/10/24/Back Door_00_20261024164354.mp4,24,2.9,123,79,0,no,car:24
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020083020.mp4,60,7.2,121,78,20,YES,car:41 person:20
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020083008.mp4,48,5.4,113,75,39,YES,person:39
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020082956.mp4,48,5.6,116,77,31,YES,person:31
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020082948.mp4,48,5.5,114,76,48,YES,person:48
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020082944.mp4,24,2.8,118,74,24,YES,person:24
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020082922.mp4,24,2.9,120,74,24,YES,person:24
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020082815.mp4,72,8.3,116,76,72,YES,person:72
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020082755.mp4,24,2.9,121,77,24,YES,person:24
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020082704.mp4,24,2.8,118,75,12,YES,person:12
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020082645.mp4,36,4.3,120,78,36,YES,person:36
+camera2,/home/camera2/2026/10/20/Back Door_00_20261020082628.mp4,24,2.9,121,78,24,YES,person:24
+camera2,/home/camera2/2026/10/19/Back Door_00_20261019214955.mp4,180,20.6,115,77,133,YES,person:133
+camera2,/home/camera2/2026/10/19/Back Door_00_20261019214854.mp4,108,12.3,114,76,108,YES,person:108
+camera2,/home/camera2/2026/10/19/Back Door_00_20261019214802.mp4,168,19.4,115,77,142,YES,person:142
+camera2,/home/camera2/2026/10/19/Back Door_00_20261019214740.mp4,24,2.9,122,77,24,YES,person:24
+camera2,/home/camera2/2026/10/19/Back Door_00_20261019195651.mp4,36,4.2,117,75,24,YES,person:24
+camera2,/home/camera2/2026/10/19/Back Door_00_20261019195631.mp4,24,2.9,121,76,24,YES,person:24
+camera2,/home/camera2/2026/10/19/Back Door_00_20261019194823.mp4,48,5.6,116,76,29,YES,person:29
+camera2,/home/camera2/2026/10/19/Back Door_00_20261019190217.mp4,48,5.7,118,77,29,YES,person:32
+camera2,/home/camera2/2026/10/19/Back Door_00_20261019190104.mp4,48,5.6,118,76,27,YES,person:27

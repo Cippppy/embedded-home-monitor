@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Collect evidence for report Section 8 from the Pi.
-# Usage:  sudo bash collect_results.sh > results.txt
+# Usage:  sudo bash collect_results.sh 2>&1 | tee ~/results.txt
 SERVICES="camera-detect dashboard nucleo-collector teensy-receiver wg-quick@wg0 vsftpd"
 RESULTS=/srv/cameras/results
 TEENSY_DB=/opt/dashboard/nodes/teensy.db
@@ -17,6 +17,17 @@ for s in $SERVICES; do
 done
 echo "===== Failed units"; systemctl --failed --no-pager
 echo "===== Boot history (watchdog resets show up as extra boots)"; journalctl --list-boots --no-pager | tail -n 15
+echo "===== How each earlier boot ended"
+for i in $(journalctl --list-boots --no-pager -q 2>/dev/null | awk '$1 ~ /^-[0-9]+$/ {print $1}'); do
+  ended=$(journalctl -b "$i" -n 1 --no-pager -q -o short-iso 2>/dev/null | cut -c1-19)
+  if journalctl -b "$i" -n 400 --no-pager -q 2>/dev/null | grep -q -E \
+     "systemd-shutdown|System is (rebooting|powering down)|Reached target .*(Reboot|Power-Off|Halt)|reboot: Restarting|reboot: Power down"; then
+    kind="clean (someone ran reboot/shutdown)"
+  else
+    kind="UNCLEAN (crash, watchdog reset or power loss)"
+  fi
+  printf 'boot %4s ended %s  %s\n' "$i" "$ended" "$kind"
+done
 echo "===== WireGuard peers"; wg show 2>/dev/null | grep -E "peer|latest handshake|transfer"
 echo "===== Camera clips per camera per day (last 7 days)"
 for cam in /home/camera1 /home/camera2; do
@@ -65,4 +76,12 @@ print("status msgs:  ", q("SELECT COUNT(*) FROM status WHERE ts>=?")[0][0], "(ex
 print("log events:   ", q("SELECT event, COUNT(*) FROM node_log WHERE ts>=? GROUP BY event"))
 print("latest status:", con.execute("SELECT uptime_s, queued, dropped FROM status ORDER BY ts DESC LIMIT 1").fetchone(),
       "(uptime_s, queued, dropped)")
+fmt = lambda t: time.strftime("%Y-%m-%d %H:%M:%S", time.localtime(t)) if t else "never"
+print("last status message:", fmt(con.execute("SELECT MAX(ts) FROM status").fetchone()[0]))
+print("last motion event:  ", fmt(con.execute("SELECT MAX(ts) FROM motion_events").fetchone()[0]))
+print("all-time totals:     status", con.execute("SELECT COUNT(*) FROM status").fetchone()[0],
+      "| motion starts", con.execute("SELECT COUNT(*) FROM motion_events WHERE state=1").fetchone()[0])
+print("last 8 connection-log entries:")
+for ts, ev, d in con.execute("SELECT ts, event, detail FROM node_log ORDER BY ts DESC LIMIT 8"):
+    print("  ", fmt(ts), ev, d or "")
 PY

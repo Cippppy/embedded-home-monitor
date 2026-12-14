@@ -1,0 +1,261 @@
+===== Date
+Sun 13 Dec 22:07:15 EST 2026
+===== Uptime
+up 14 hours, 14 minutes
+up since: 2026-12-13 07:53:09
+===== CPU temperature / throttling
+temp=47.7'C
+throttled=0x0
+(throttled=0x0 means never throttled since boot)
+===== Disk
+/dev/mmcblk0p2  469G   18G  427G   5% /
+Filesystem      Size  Used Avail Use% Mounted on
+===== Hub services
+camera-detect          active=active    enabled=enabled   since=Sun 2026-12-13 07:53:15 EST
+dashboard              active=active    enabled=enabled   since=Sun 2026-12-13 07:53:24 EST
+nucleo-collector       active=active    enabled=enabled   since=Sun 2026-12-13 07:53:24 EST
+teensy-receiver        active=active    enabled=enabled   since=Sun 2026-12-13 07:53:24 EST
+wg-quick@wg0           active=active    enabled=enabled   since=Sun 2026-12-13 07:53:25 EST
+vsftpd                 active=active    enabled=enabled   since=Sun 2026-12-13 07:53:18 EST
+===== Failed units
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+0 loaded units listed.
+===== Boot history (watchdog resets show up as extra boots)
+ -14 99a11de2641d40cbab649ec86aac4d5c Tue 2026-12-08 19:00:39 EST Tue 2026-12-08 20:02:27 EST
+ -13 905d2832da454ac39b4fc1423e2f3e47 Tue 2026-12-08 20:12:54 EST Wed 2026-12-09 05:47:40 EST
+ -12 953cb5443d954dae88964bac6e857dd1 Wed 2026-12-09 05:49:56 EST Wed 2026-12-09 07:58:19 EST
+ -11 dc8cf92db94d46aba5575408e3d73ead Wed 2026-12-09 07:58:49 EST Wed 2026-12-09 13:40:26 EST
+ -10 2c690a9d61624bbbaa9c42f3ec4dfeb6 Wed 2026-12-09 13:46:09 EST Thu 2026-12-10 06:34:23 EST
+  -9 c14fd45d7c764448a47c9cd4197fc41f Thu 2026-12-10 06:35:33 EST Thu 2026-12-10 20:01:04 EST
+  -8 461497592bcd4cbd920314554d3effba Thu 2026-12-10 20:02:21 EST Fri 2026-12-11 04:33:15 EST
+  -7 16e132ca48e7476598940b4a4c1e1bb1 Fri 2026-12-11 04:34:17 EST Sat 2026-12-12 09:58:05 EST
+  -6 cc36ca3424214f2288bdf660a4d16ec8 Sat 2026-12-12 09:59:21 EST Sat 2026-12-12 13:18:25 EST
+  -5 cd16c8fdf984416095aeb2dd7c6d4041 Sat 2026-12-12 13:21:07 EST Sat 2026-12-12 13:21:43 EST
+  -4 d25e7a495d484c269a24220de915f0be Sat 2026-12-12 13:23:11 EST Sat 2026-12-12 14:31:10 EST
+  -3 ce1449d143a342f2bf096e5ad759f096 Sat 2026-12-12 14:33:20 EST Sat 2026-12-12 17:34:49 EST
+  -2 92a6dd1ca1924d38831a4ad429839437 Sat 2026-12-12 17:17:02 EST Sat 2026-12-12 21:40:30 EST
+  -1 f94c708921f04b3b99341a89e2c4e46d Sat 2026-12-12 21:41:42 EST Sun 2026-12-13 07:51:08 EST
+   0 76215f62b7564d55861f09c5f5a544a9 Sun 2026-12-13 07:53:13 EST Sun 2026-12-13 22:07:15 EST
+===== How each earlier boot ended
+boot -138 ended 2026-11-10T21:56:28  UNCLEAN (crash, watchdog reset or power loss)
+boot -137 ended 2026-11-10T22:08:17  UNCLEAN (crash, watchdog reset or power loss)
+boot -136 ended 2026-11-10T22:30:47  UNCLEAN (crash, watchdog reset or power loss)
+boot -135 ended 2026-11-10T22:36:38  UNCLEAN (crash, watchdog reset or power loss)
+boot -134 ended 2026-11-10T22:48:31  UNCLEAN (crash, watchdog reset or power loss)
+boot -133 ended 2026-11-10T23:06:11  UNCLEAN (crash, watchdog reset or power loss)
+boot -132 ended 2026-11-10T23:42:00  UNCLEAN (crash, watchdog reset or power loss)
+boot -131 ended 2026-11-11T00:03:57  UNCLEAN (crash, watchdog reset or power loss)
+boot -130 ended 2026-11-11T00:37:16  UNCLEAN (crash, watchdog reset or power loss)
+boot -129 ended 2026-11-11T01:12:40  UNCLEAN (crash, watchdog reset or power loss)
+boot -128 ended 2026-11-11T01:39:50  UNCLEAN (crash, watchdog reset or power loss)
+boot -127 ended 2026-11-11T02:00:20  UNCLEAN (crash, watchdog reset or power loss)
+boot -126 ended 2026-11-11T02:29:20  UNCLEAN (crash, watchdog reset or power loss)
+boot -125 ended 2026-11-11T03:03:51  UNCLEAN (crash, watchdog reset or power loss)
+boot -124 ended 2026-11-11T03:07:07  UNCLEAN (crash, watchdog reset or power loss)
+boot -123 ended 2026-11-11T04:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot -122 ended 2026-11-11T05:03:09  UNCLEAN (crash, watchdog reset or power loss)
+boot -121 ended 2026-11-11T05:55:02  UNCLEAN (crash, watchdog reset or power loss)
+boot -120 ended 2026-11-11T06:00:16  UNCLEAN (crash, watchdog reset or power loss)
+boot -119 ended 2026-11-11T06:20:23  UNCLEAN (crash, watchdog reset or power loss)
+boot -118 ended 2026-11-11T06:27:32  UNCLEAN (crash, watchdog reset or power loss)
+boot -117 ended 2026-11-11T06:29:48  UNCLEAN (crash, watchdog reset or power loss)
+boot -116 ended 2026-11-11T06:44:57  UNCLEAN (crash, watchdog reset or power loss)
+boot -115 ended 2026-11-11T07:07:23  UNCLEAN (crash, watchdog reset or power loss)
+boot -114 ended 2026-11-11T07:24:41  UNCLEAN (crash, watchdog reset or power loss)
+boot -113 ended 2026-11-11T08:15:11  UNCLEAN (crash, watchdog reset or power loss)
+boot -112 ended 2026-11-11T08:22:55  UNCLEAN (crash, watchdog reset or power loss)
+boot -111 ended 2026-11-11T12:17:37  UNCLEAN (crash, watchdog reset or power loss)
+boot -110 ended 2026-11-11T13:32:28  UNCLEAN (crash, watchdog reset or power loss)
+boot -109 ended 2026-11-11T22:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot -108 ended 2026-11-11T22:43:08  UNCLEAN (crash, watchdog reset or power loss)
+boot -107 ended 2026-11-11T23:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot -106 ended 2026-11-12T07:21:55  UNCLEAN (crash, watchdog reset or power loss)
+boot -105 ended 2026-11-12T19:50:44  UNCLEAN (crash, watchdog reset or power loss)
+boot -104 ended 2026-11-12T21:32:15  UNCLEAN (crash, watchdog reset or power loss)
+boot -103 ended 2026-11-13T14:05:27  UNCLEAN (crash, watchdog reset or power loss)
+boot -102 ended 2026-11-14T07:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot -101 ended 2026-11-14T08:05:17  UNCLEAN (crash, watchdog reset or power loss)
+boot -100 ended 2026-11-14T11:48:14  UNCLEAN (crash, watchdog reset or power loss)
+boot  -99 ended 2026-11-14T18:22:21  UNCLEAN (crash, watchdog reset or power loss)
+boot  -98 ended 2026-11-14T19:37:42  UNCLEAN (crash, watchdog reset or power loss)
+boot  -97 ended 2026-11-15T16:29:28  UNCLEAN (crash, watchdog reset or power loss)
+boot  -96 ended 2026-11-15T20:36:29  UNCLEAN (crash, watchdog reset or power loss)
+boot  -95 ended 2026-11-15T21:11:38  UNCLEAN (crash, watchdog reset or power loss)
+boot  -94 ended 2026-11-16T07:11:12  UNCLEAN (crash, watchdog reset or power loss)
+boot  -93 ended 2026-11-16T08:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -92 ended 2026-11-16T16:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -91 ended 2026-11-16T19:38:04  UNCLEAN (crash, watchdog reset or power loss)
+boot  -90 ended 2026-11-16T19:45:04  UNCLEAN (crash, watchdog reset or power loss)
+boot  -89 ended 2026-11-16T21:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -88 ended 2026-11-16T22:04:16  UNCLEAN (crash, watchdog reset or power loss)
+boot  -87 ended 2026-11-17T01:09:02  UNCLEAN (crash, watchdog reset or power loss)
+boot  -86 ended 2026-11-18T02:51:47  UNCLEAN (crash, watchdog reset or power loss)
+boot  -85 ended 2026-11-18T09:34:58  UNCLEAN (crash, watchdog reset or power loss)
+boot  -84 ended 2026-11-18T12:19:08  UNCLEAN (crash, watchdog reset or power loss)
+boot  -83 ended 2026-11-18T13:21:43  UNCLEAN (crash, watchdog reset or power loss)
+boot  -82 ended 2026-11-18T17:06:19  UNCLEAN (crash, watchdog reset or power loss)
+boot  -81 ended 2026-11-19T00:41:08  UNCLEAN (crash, watchdog reset or power loss)
+boot  -80 ended 2026-11-19T01:15:00  UNCLEAN (crash, watchdog reset or power loss)
+boot  -79 ended 2026-11-19T02:40:36  UNCLEAN (crash, watchdog reset or power loss)
+boot  -78 ended 2026-11-19T15:37:25  UNCLEAN (crash, watchdog reset or power loss)
+boot  -77 ended 2026-11-19T16:39:16  UNCLEAN (crash, watchdog reset or power loss)
+boot  -76 ended 2026-11-19T17:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -75 ended 2026-11-20T06:39:47  UNCLEAN (crash, watchdog reset or power loss)
+boot  -74 ended 2026-11-20T11:24:54  UNCLEAN (crash, watchdog reset or power loss)
+boot  -73 ended 2026-11-20T12:00:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -72 ended 2026-11-21T11:17:56  UNCLEAN (crash, watchdog reset or power loss)
+boot  -71 ended 2026-11-21T14:51:24  UNCLEAN (crash, watchdog reset or power loss)
+boot  -70 ended   UNCLEAN (crash, watchdog reset or power loss)
+boot  -69 ended 2026-11-21T22:28:28  UNCLEAN (crash, watchdog reset or power loss)
+boot  -68 ended 2026-11-22T11:23:22  UNCLEAN (crash, watchdog reset or power loss)
+boot  -67 ended 2026-11-22T11:25:42  UNCLEAN (crash, watchdog reset or power loss)
+boot  -66 ended 2026-11-22T22:58:11  UNCLEAN (crash, watchdog reset or power loss)
+boot  -65 ended 2026-11-23T08:31:54  UNCLEAN (crash, watchdog reset or power loss)
+boot  -64 ended 2026-11-24T15:51:46  UNCLEAN (crash, watchdog reset or power loss)
+boot  -63 ended 2026-11-24T21:41:57  UNCLEAN (crash, watchdog reset or power loss)
+boot  -62 ended 2026-11-24T22:39:45  UNCLEAN (crash, watchdog reset or power loss)
+boot  -61 ended 2026-11-25T01:06:23  UNCLEAN (crash, watchdog reset or power loss)
+boot  -60 ended 2026-11-25T02:30:15  UNCLEAN (crash, watchdog reset or power loss)
+boot  -59 ended 2026-11-25T05:50:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -58 ended 2026-11-25T10:17:18  UNCLEAN (crash, watchdog reset or power loss)
+boot  -57 ended 2026-11-26T02:29:20  UNCLEAN (crash, watchdog reset or power loss)
+boot  -56 ended 2026-11-26T02:56:08  UNCLEAN (crash, watchdog reset or power loss)
+boot  -55 ended 2026-11-26T11:43:41  UNCLEAN (crash, watchdog reset or power loss)
+boot  -54 ended 2026-11-26T12:29:54  UNCLEAN (crash, watchdog reset or power loss)
+boot  -53 ended 2026-11-26T16:29:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -52 ended 2026-11-26T20:30:33  UNCLEAN (crash, watchdog reset or power loss)
+boot  -51 ended 2026-11-26T20:39:06  UNCLEAN (crash, watchdog reset or power loss)
+boot  -50 ended 2026-11-27T02:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -49 ended 2026-11-27T07:53:23  UNCLEAN (crash, watchdog reset or power loss)
+boot  -48 ended 2026-11-27T13:50:31  UNCLEAN (crash, watchdog reset or power loss)
+boot  -47 ended 2026-11-28T12:36:11  UNCLEAN (crash, watchdog reset or power loss)
+boot  -46 ended 2026-11-28T14:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -45 ended 2026-11-28T20:59:40  UNCLEAN (crash, watchdog reset or power loss)
+boot  -44 ended 2026-11-29T06:25:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -43 ended 2026-11-29T09:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -42 ended 2026-11-29T12:57:18  UNCLEAN (crash, watchdog reset or power loss)
+boot  -41 ended 2026-11-29T15:21:02  UNCLEAN (crash, watchdog reset or power loss)
+boot  -40 ended 2026-11-29T21:57:10  UNCLEAN (crash, watchdog reset or power loss)
+boot  -39 ended 2026-11-30T11:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -38 ended 2026-11-30T15:24:19  UNCLEAN (crash, watchdog reset or power loss)
+boot  -37 ended 2026-11-30T23:31:44  UNCLEAN (crash, watchdog reset or power loss)
+boot  -36 ended 2026-12-01T03:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -35 ended 2026-12-01T10:18:12  UNCLEAN (crash, watchdog reset or power loss)
+boot  -34 ended 2026-12-01T13:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -33 ended 2026-12-01T16:23:17  UNCLEAN (crash, watchdog reset or power loss)
+boot  -32 ended 2026-12-01T21:46:14  UNCLEAN (crash, watchdog reset or power loss)
+boot  -31 ended 2026-12-01T22:19:33  UNCLEAN (crash, watchdog reset or power loss)
+boot  -30 ended 2026-12-02T01:15:34  UNCLEAN (crash, watchdog reset or power loss)
+boot  -29 ended 2026-12-02T02:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -28 ended 2026-12-02T08:19:41  UNCLEAN (crash, watchdog reset or power loss)
+boot  -27 ended 2026-12-02T10:21:56  UNCLEAN (crash, watchdog reset or power loss)
+boot  -26 ended 2026-12-02T15:21:04  UNCLEAN (crash, watchdog reset or power loss)
+boot  -25 ended 2026-12-04T04:25:43  UNCLEAN (crash, watchdog reset or power loss)
+boot  -24 ended 2026-12-04T04:58:05  UNCLEAN (crash, watchdog reset or power loss)
+boot  -23 ended 2026-12-04T23:03:57  UNCLEAN (crash, watchdog reset or power loss)
+boot  -22 ended 2026-12-04T23:11:53  UNCLEAN (crash, watchdog reset or power loss)
+boot  -21 ended 2026-12-05T06:55:04  UNCLEAN (crash, watchdog reset or power loss)
+boot  -20 ended 2026-12-07T15:37:53  UNCLEAN (crash, watchdog reset or power loss)
+boot  -19 ended 2026-12-07T22:33:59  UNCLEAN (crash, watchdog reset or power loss)
+boot  -18 ended 2026-12-08T01:24:43  UNCLEAN (crash, watchdog reset or power loss)
+boot  -17 ended 2026-12-08T11:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -16 ended 2026-12-08T17:17:01  UNCLEAN (crash, watchdog reset or power loss)
+boot  -15 ended 2026-12-08T18:59:29  UNCLEAN (crash, watchdog reset or power loss)
+boot  -14 ended 2026-12-08T20:02:27  UNCLEAN (crash, watchdog reset or power loss)
+boot  -13 ended 2026-12-09T05:47:40  UNCLEAN (crash, watchdog reset or power loss)
+boot  -12 ended 2026-12-09T07:58:19  UNCLEAN (crash, watchdog reset or power loss)
+boot  -11 ended 2026-12-09T13:40:26  UNCLEAN (crash, watchdog reset or power loss)
+boot  -10 ended 2026-12-10T06:34:23  UNCLEAN (crash, watchdog reset or power loss)
+boot   -9 ended 2026-12-10T20:01:04  UNCLEAN (crash, watchdog reset or power loss)
+boot   -8 ended 2026-12-11T04:33:15  UNCLEAN (crash, watchdog reset or power loss)
+boot   -7 ended 2026-12-12T09:58:05  UNCLEAN (crash, watchdog reset or power loss)
+boot   -6 ended 2026-12-12T13:18:25  UNCLEAN (crash, watchdog reset or power loss)
+boot   -5 ended 2026-12-12T13:21:43  UNCLEAN (crash, watchdog reset or power loss)
+boot   -4 ended 2026-12-12T14:31:10  UNCLEAN (crash, watchdog reset or power loss)
+boot   -3 ended 2026-12-12T17:34:49  UNCLEAN (crash, watchdog reset or power loss)
+boot   -2 ended 2026-12-12T21:40:30  UNCLEAN (crash, watchdog reset or power loss)
+boot   -1 ended 2026-12-13T07:51:08  UNCLEAN (crash, watchdog reset or power loss)
+===== WireGuard peers
+peer: jIAws5NTrZ/gpqDIfceQYXFyclxh0E4tDhUvrcb8c2Q=
+  latest handshake: 1 minute, 14 seconds ago
+  transfer: 15.69 MiB received, 18.64 MiB sent
+peer: SPXlhsimExvQlQMjdrqEVZb04ivcUPy35ifg1nTxQGc=
+peer: Mq3uLyaMS/YPK0/GAEDF1br0uBInUJ2M6Y5rIfn79A0=
+===== Camera clips per camera per day (last 7 days)
+      3 /home/camera1  2026-12-12
+      5 /home/camera2  2026-12-12
+     50 /home/camera2  2026-12-13
+33M	/home/camera1
+228M	/home/camera2
+41M	/srv/cameras/results
+===== Detection timing (runs.csv, last 10 batches)
+2026-12-13T09:37:53  yolo26n_ncnn_model  5  2  276  39.6   144  79
+2026-12-13T09:39:03  yolo26n_ncnn_model  5  2  84   12.8   153  82
+2026-12-13T09:40:16  yolo26n_ncnn_model  5  1  144  20.7   144  80
+2026-12-13T09:41:06  yolo26n_ncnn_model  5  1  84   12.3   147  79
+2026-12-13T09:42:19  yolo26n_ncnn_model  5  2  192  28.0   146  81
+2026-12-13T09:43:17  yolo26n_ncnn_model  5  1  60   9.0    151  82
+2026-12-13T09:43:56  yolo26n_ncnn_model  5  1  48   7.2    150  82
+2026-12-13T09:46:03  yolo26n_ncnn_model  5  5  780  111.0  142  79
+2026-12-13T09:48:24  yolo26n_ncnn_model  5  1  24   3.8    157  81
+2026-12-13T09:49:28  yolo26n_ncnn_model  5  2  120  17.7   147  80
+===== Detection timing averages over all batches
+batches=45 clips=87 frames=4680
+mean total 163 ms/frame, mean inference 94 ms/frame, 6.13 analyzed frames/s
+===== Clips analyzed / failed
+analyzed: 96
+failed:   0
+===== Objects found (all clips)
+person       detections=  2055 clips=33
+tv           detections=  1685 clips=29
+bottle       detections=  1626 clips=23
+car          detections=  1215 clips=16
+bed          detections=  1055 clips=9
+chair        detections=   906 clips=22
+couch        detections=   728 clips=11
+refrigerator detections=   679 clips=22
+suitcase     detections=   648 clips=19
+truck        detections=    74 clips=1
+oven         detections=    42 clips=12
+surfboard    detections=    38 clips=6
+laptop       detections=    28 clips=4
+microwave    detections=    22 clips=13
+backpack     detections=    21 clips=1
+handbag      detections=    15 clips=6
+remote       detections=    12 clips=4
+cell phone   detections=    10 clips=2
+bicycle      detections=     9 clips=2
+keyboard     detections=     7 clips=1
+dining table detections=     6 clips=1
+traffic light detections=     4 clips=2
+bird         detections=     3 clips=2
+cat          detections=     3 clips=1
+skateboard   detections=     2 clips=2
+book         detections=     2 clips=1
+potted plant detections=     2 clips=1
+elephant     detections=     1 clips=1
+apple        detections=     1 clips=1
+bowl         detections=     1 clips=1
+umbrella     detections=     1 clips=1
+train        detections=     1 clips=1
+===== NUCLEO collector state
+latest: {'seq': 51250, 'temp_c': 23.64, 'rh': 41.68, 'press_hpa': 1026.67, 'die_c': 33.4, 'via': 'uart'}
+eth lost packets since collector start: 0 | latest seq: 51250
+uart last rx 2 s ago; eth last rx 2 s ago
+===== Teensy node (last 24 h)
+motion starts: 0
+status msgs:   0 (expected ~43200 at one per 2 s)
+log events:    []
+latest status: (977, 0, 0) (uptime_s, queued, dropped)
+last status message: 2026-12-12 18:21:28
+last motion event:   2026-12-12 18:20:38
+all-time totals:     status 2755 | motion starts 84
+last 8 connection-log entries:
+   2026-12-12 18:21:58 disconnect ('10.0.0.234', 12262)
+   2026-12-12 18:05:20 hello fw 1.0
+   2026-12-12 18:05:19 connect ('10.0.0.234', 12262)
+   2026-12-12 18:04:16 disconnect ('10.0.0.234', 24622)
+   2026-12-12 17:52:12 hello fw 1.0
+   2026-12-12 17:52:12 connect ('10.0.0.234', 24622)
+   2026-12-07 21:25:17 disconnect ('10.0.0.235', 26401)
+   2026-12-07 20:35:57 hello fw 1.0
