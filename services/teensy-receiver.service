@@ -1,0 +1,23 @@
+# /etc/systemd/system/teensy-receiver.service
+# Replace <user> with your Pi username (and the path if you put the script elsewhere).
+#   sudo cp teensy-receiver.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now teensy-receiver
+#   journalctl -u teensy-receiver -f        # live log
+[Unit]
+Description=Teensy 4.1 sensor node receiver (TCP -> SQLite)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=cip
+WorkingDirectory=/opt/dashboard/nodes
+ExecStart=/opt/dashboard/venv/bin/python /opt/dashboard/nodes/pi_teensy_receiver.py
+Environment=TEENSY_PORT=5005
+Environment=TEENSY_TOKEN=change-me
+Environment=TEENSY_DB=/opt/dashboard/nodes/teensy.db
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

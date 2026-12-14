@@ -1,0 +1,18 @@
+[Unit]
+Description=Camera object detection (YOLO) - analyzes new clips as they arrive
+After=local-fs.target
+
+[Service]
+User=dashboard
+Group=dashboard
+WorkingDirectory=/opt/dashboard/vision
+ExecStart=/opt/dashboard/venv/bin/python /opt/dashboard/vision/detect.py
+Environment=PYTHONUNBUFFERED=1
+Environment=YOLO_CONFIG_DIR=/tmp/Ultralytics
+# Lower priority so the dashboard stays responsive while a backlog is processed
+Nice=10
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

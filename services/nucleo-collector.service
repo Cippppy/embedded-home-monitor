@@ -1,0 +1,18 @@
+[Unit]
+Description=NUCLEO data collector (UART + UDP)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=dashboard
+Group=dashboard
+SupplementaryGroups=dialout plugdev
+ExecStart=/opt/dashboard/venv/bin/python /opt/dashboard/nodes/nucleo_collector.py
+# /run/nucleo: live state for the dashboard (RAM). /var/lib/nucleo: daily CSV logs.
+RuntimeDirectory=nucleo
+StateDirectory=nucleo
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
