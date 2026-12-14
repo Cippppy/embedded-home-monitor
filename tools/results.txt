@@ -1,0 +1,110 @@
+===== Date
+Sun 13 Dec 21:56:18 EST 2026
+===== Uptime
+up 14 hours, 3 minutes
+up since: 2026-12-13 07:53:09
+===== CPU temperature / throttling
+temp=47.2'C
+throttled=0x0
+(throttled=0x0 means never throttled since boot)
+===== Disk
+/dev/mmcblk0p2  469G   18G  427G   5% /
+Filesystem      Size  Used Avail Use% Mounted on
+===== Hub services
+camera-detect          active=active    enabled=enabled   since=Sun 2026-12-13 07:53:15 EST
+dashboard              active=active    enabled=enabled   since=Sun 2026-12-13 07:53:24 EST
+nucleo-collector       active=active    enabled=enabled   since=Sun 2026-12-13 07:53:24 EST
+teensy-receiver        active=active    enabled=enabled   since=Sun 2026-12-13 07:53:24 EST
+wg-quick@wg0           active=active    enabled=enabled   since=Sun 2026-12-13 07:53:25 EST
+vsftpd                 active=active    enabled=enabled   since=Sun 2026-12-13 07:53:18 EST
+===== Failed units
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+0 loaded units listed.
+===== Boot history (watchdog resets show up as extra boots)
+ -14 99a11de2641d40cbab649ec86aac4d5c Tue 2026-12-08 19:00:39 EST Tue 2026-12-08 20:02:27 EST
+ -13 905d2832da454ac39b4fc1423e2f3e47 Tue 2026-12-08 20:12:54 EST Wed 2026-12-09 05:47:40 EST
+ -12 953cb5443d954dae88964bac6e857dd1 Wed 2026-12-09 05:49:56 EST Wed 2026-12-09 07:58:19 EST
+ -11 dc8cf92db94d46aba5575408e3d73ead Wed 2026-12-09 07:58:49 EST Wed 2026-12-09 13:40:26 EST
+ -10 2c690a9d61624bbbaa9c42f3ec4dfeb6 Wed 2026-12-09 13:46:09 EST Thu 2026-12-10 06:34:23 EST
+  -9 c14fd45d7c764448a47c9cd4197fc41f Thu 2026-12-10 06:35:33 EST Thu 2026-12-10 20:01:04 EST
+  -8 461497592bcd4cbd920314554d3effba Thu 2026-12-10 20:02:21 EST Fri 2026-12-11 04:33:15 EST
+  -7 16e132ca48e7476598940b4a4c1e1bb1 Fri 2026-12-11 04:34:17 EST Sat 2026-12-12 09:58:05 EST
+  -6 cc36ca3424214f2288bdf660a4d16ec8 Sat 2026-12-12 09:59:21 EST Sat 2026-12-12 13:18:25 EST
+  -5 cd16c8fdf984416095aeb2dd7c6d4041 Sat 2026-12-12 13:21:07 EST Sat 2026-12-12 13:21:43 EST
+  -4 d25e7a495d484c269a24220de915f0be Sat 2026-12-12 13:23:11 EST Sat 2026-12-12 14:31:10 EST
+  -3 ce1449d143a342f2bf096e5ad759f096 Sat 2026-12-12 14:33:20 EST Sat 2026-12-12 17:34:49 EST
+  -2 92a6dd1ca1924d38831a4ad429839437 Sat 2026-12-12 17:17:02 EST Sat 2026-12-12 21:40:30 EST
+  -1 f94c708921f04b3b99341a89e2c4e46d Sat 2026-12-12 21:41:42 EST Sun 2026-12-13 07:51:08 EST
+   0 76215f62b7564d55861f09c5f5a544a9 Sun 2026-12-13 07:53:13 EST Sun 2026-12-13 21:56:18 EST
+===== WireGuard peers
+peer: jIAws5NTrZ/gpqDIfceQYXFyclxh0E4tDhUvrcb8c2Q=
+  latest handshake: 21 seconds ago
+  transfer: 5.35 MiB received, 17.25 MiB sent
+peer: SPXlhsimExvQlQMjdrqEVZb04ivcUPy35ifg1nTxQGc=
+peer: Mq3uLyaMS/YPK0/GAEDF1br0uBInUJ2M6Y5rIfn79A0=
+===== Camera clips per camera per day (last 7 days)
+      3 /home/camera1  2026-12-12
+      5 /home/camera2  2026-12-12
+     50 /home/camera2  2026-12-13
+33M	/home/camera1
+228M	/home/camera2
+41M	/srv/cameras/results
+===== Detection timing (runs.csv, last 10 batches)
+2026-12-13T09:37:53  yolo26n_ncnn_model  5  2  276  39.6   144  79
+2026-12-13T09:39:03  yolo26n_ncnn_model  5  2  84   12.8   153  82
+2026-12-13T09:40:16  yolo26n_ncnn_model  5  1  144  20.7   144  80
+2026-12-13T09:41:06  yolo26n_ncnn_model  5  1  84   12.3   147  79
+2026-12-13T09:42:19  yolo26n_ncnn_model  5  2  192  28.0   146  81
+2026-12-13T09:43:17  yolo26n_ncnn_model  5  1  60   9.0    151  82
+2026-12-13T09:43:56  yolo26n_ncnn_model  5  1  48   7.2    150  82
+2026-12-13T09:46:03  yolo26n_ncnn_model  5  5  780  111.0  142  79
+2026-12-13T09:48:24  yolo26n_ncnn_model  5  1  24   3.8    157  81
+2026-12-13T09:49:28  yolo26n_ncnn_model  5  2  120  17.7   147  80
+===== Detection timing averages over all batches
+batches=45 clips=87 frames=4680
+mean total 163 ms/frame, mean inference 94 ms/frame, 6.13 analyzed frames/s
+===== Clips analyzed / failed
+analyzed: 96
+failed:   0
+===== Objects found (all clips)
+person       detections=  2055 clips=33
+tv           detections=  1685 clips=29
+bottle       detections=  1626 clips=23
+car          detections=  1215 clips=16
+bed          detections=  1055 clips=9
+chair        detections=   906 clips=22
+couch        detections=   728 clips=11
+refrigerator detections=   679 clips=22
+suitcase     detections=   648 clips=19
+truck        detections=    74 clips=1
+oven         detections=    42 clips=12
+surfboard    detections=    38 clips=6
+laptop       detections=    28 clips=4
+microwave    detections=    22 clips=13
+backpack     detections=    21 clips=1
+handbag      detections=    15 clips=6
+remote       detections=    12 clips=4
+cell phone   detections=    10 clips=2
+bicycle      detections=     9 clips=2
+keyboard     detections=     7 clips=1
+dining table detections=     6 clips=1
+traffic light detections=     4 clips=2
+bird         detections=     3 clips=2
+cat          detections=     3 clips=1
+skateboard   detections=     2 clips=2
+book         detections=     2 clips=1
+potted plant detections=     2 clips=1
+elephant     detections=     1 clips=1
+apple        detections=     1 clips=1
+bowl         detections=     1 clips=1
+umbrella     detections=     1 clips=1
+train        detections=     1 clips=1
+===== NUCLEO collector state
+latest: {'seq': 50596, 'temp_c': 23.77, 'rh': 41.34, 'press_hpa': 1026.89, 'die_c': 33.8, 'via': 'eth'}
+eth lost packets since collector start: 0 | latest seq: 50596
+uart last rx 1 s ago; eth last rx 1 s ago
+===== Teensy node (last 24 h)
+motion starts: 0
+status msgs:   0 (expected ~43200 at one per 2 s)
+log events:    []
+latest status: (977, 0, 0) (uptime_s, queued, dropped)
